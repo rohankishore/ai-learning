@@ -1,11 +1,17 @@
+"""
+Goal: generate `y = 3x + 2 + noise`, learn `w` and `b` with gradient descent, plot the fitted line
+"""
+
 import numpy as np
 
 rng = np.random.default_rng() #initialize the random num generator
 
-arr_int = rng.integers(low=1, high=100, endpoint=True) 
+x = rng.integers(low=1, high=100, endpoint=True)  # random vals required for x
+noise = np.random.randn(100) #random vals for noise
 
 """
 Notes for myself here. low is inclusive while high isnt. So adding endpoint=True makes the high inclusive too. 
 Or you can just make high += 1 , but that didnt amaze me much :)
 """
 
+y = 3*x + 2 + noise # no need of loop. this is called 
