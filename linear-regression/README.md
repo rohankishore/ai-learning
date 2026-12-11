@@ -6,7 +6,7 @@ Practising few projects on linear regression to get a grasp on the topic. Here's
 
 - [✅] **1. Fake line fitting**: generate `y = 3x + 2 + noise`, learn `w` and `b` with gradient descent, plot the fitted line
 - [✅] **2. MSE and RMSE**: PRactice MSE and RMSE
-- [ ] **3. Study hours vs marks**: make your own small dataset and predict marks for a new input
+- [✅] **3. Study hours vs marks**: make your own small dataset and predict marks for a new input
 - [ ] **4. Normal equation version**: solve with `w = (XᵀX)⁻¹Xᵀy` in NumPy and compare with your gradient descent result
 - [ ] **5. Learning rate experiment**: try several learning rates, plot the loss curves, find when it diverges
 - [ ] **6. Multi-feature house prices**: area, bedrooms, age; normalize features and compare training speed with and without it
