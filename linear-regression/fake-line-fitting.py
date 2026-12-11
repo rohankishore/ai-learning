@@ -18,4 +18,8 @@ y = 3*x + 2 + noise #no need of loop. this is called vectorization or broadcasti
 
 lr = 1 # learning rate
 
-w,b = 0,0 #initial w and b
+w,b = 0.0 ,0.0 #initial w and b
+epochs = 2000 # max epoch count
+
+for epoch in range(epochs):
+    
