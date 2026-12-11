@@ -33,4 +33,10 @@ for epoch in range(epochs):
     the math for this is in README.
     """
 
-    
+    if epoch % 200 == 0: #increase to 500 for fewer updates, or to 50 for much more. this is done to not flood the terminal.
+        print(epoch, loss, w, b)
+
+    print(f"Final: {w}, {b}") #should be roughly 3 or 2
+
+
+    # now to the plotting part
