@@ -2,7 +2,7 @@
 
 Practising few projects on linear regression to get a grasp on the topic. Here's a small checklist for myself:
 
-- [ ] **1. Fake line fitting**: generate `y = 3x + 2 + noise`, learn `w` and `b` with gradient descent, plot the fitted line
+- [✅] **1. Fake line fitting**: generate `y = 3x + 2 + noise`, learn `w` and `b` with gradient descent, plot the fitted line
 - [ ] **2. Loss curve plot**: track MSE every epoch and plot it to confirm it goes down
 - [ ] **3. Study hours vs marks**: make your own small dataset and predict marks for a new input
 - [ ] **4. Normal equation version**: solve with `w = (XᵀX)⁻¹Xᵀy` in NumPy and compare with your gradient descent result
@@ -12,3 +12,9 @@ Practising few projects on linear regression to get a grasp on the topic. Here's
 - [ ] **8. Train/test split and metrics**: implement MSE and R² yourself, evaluate on held-out data
 - [ ] **9. Regularization (Ridge/Lasso)**: add an L2 or L1 penalty and see how it tames overfitting from project 7
 - [ ] **10. Compare with scikit-learn**: check your weights, MSE, and R² match `LinearRegression` and `Ridge`
+
+
+## 1. Fake Line Fitting
+
+### Output
+![alt text](image.png)
