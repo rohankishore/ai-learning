@@ -16,3 +16,6 @@ Or you can just make high += 1 , but that didnt amaze me much :)
 
 y = 3*x + 2 + noise #no need of loop. this is called vectorization or broadcasting.
 
+lr = 1 # learning rate
+
+w,b = 0,0 #initial w and b
