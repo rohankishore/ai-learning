@@ -14,4 +14,6 @@ Notes for myself here. low is inclusive while high isnt. So adding endpoint=True
 Or you can just make high += 1 , but that didnt amaze me much :)
 """
 
-y = 3*x + 2 + noise # no need of loop. this is called 
+y = 3*x + 2 + noise #no need of loop. this is called vectorization or broadcasting.
+
+
