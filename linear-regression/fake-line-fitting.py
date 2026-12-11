@@ -3,6 +3,7 @@ Goal: generate `y = 3x + 2 + noise`, learn `w` and `b` with gradient descent, pl
 """
 
 import numpy as np
+import matplotlib.pyplot as plt
 
 rng = np.random.default_rng() #initialize the random num generator
 
@@ -40,3 +41,12 @@ for epoch in range(epochs):
 
 
     # now to the plotting part
+    plt.scatter(x,y)
+    xs = np.linspace(0,10,100)
+
+    """
+    A straight line is completely defined by two points, or by evaluating it across a grid of x -values. 
+    np.linspace(0, 10, 100) creates 100 evenly spaced points from 0 to 100
+    """
+
+    
