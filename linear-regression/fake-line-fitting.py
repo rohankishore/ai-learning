@@ -30,6 +30,9 @@ for epoch in range(epochs):
     dw = 2 * np.mean(error * x) 
     db = 2 * np.mean(error)
 
+    w = w - lr * dw
+    b = b - lr * db
+
     """
     the math for this is in README.
     """
@@ -37,16 +40,16 @@ for epoch in range(epochs):
     if epoch % 200 == 0: #increase to 500 for fewer updates, or to 50 for much more. this is done to not flood the terminal.
         print(epoch, loss, w, b)
 
-    print(f"Final: {w}, {b}") #should be roughly 3 or 2
+print(f"Final: {w}, {b}") #should be roughly 3 or 2
 
 
-    # now to the plotting part
-    plt.scatter(x,y)
-    xs = np.linspace(0,10,100)
+# now to the plotting part
+plt.scatter(x,y)
+xs = np.linspace(0,10,100)
 
-    """
-    A straight line is completely defined by two points, or by evaluating it across a grid of x -values. 
-    np.linspace(0, 10, 100) creates 100 evenly spaced points from 0 to 100
-    """
+"""
+A straight line is completely defined by two points, or by evaluating it across a grid of x -values. 
+np.linspace(0, 10, 100) creates 100 evenly spaced points from 0 to 100
+"""
 
-    plt.plot(xs, (w*xs + b), color="red")
+plt.plot(xs, (w*xs + b), color="red")
