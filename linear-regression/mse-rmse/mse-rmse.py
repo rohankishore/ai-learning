@@ -16,3 +16,9 @@ def mse_rmse(actual, predicted):
         err_sum = err_sum + ((y-y_hat)**2) #sum of errors. y-y_hat is the prediction error
 
     mean_error_sum = err_sum / float(len(actual)) #convert to float to avoid TypeErrors
+    rmse = sqrt(mean_error_sum)
+
+    print("MSE: ", mean_error_sum)
+    print("RMSE: ", rmse)
+
+mse_rmse(actual, predicted)
