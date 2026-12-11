@@ -12,3 +12,5 @@ Practising few projects on linear regression to get a grasp on the topic. Here's
 - [ ] **8. Train/test split and metrics**: implement MSE and R² yourself, evaluate on held-out data
 - [ ] **9. Regularization (Ridge/Lasso)**: add an L2 or L1 penalty and see how it tames overfitting from project 7
 - [ ] **10. Compare with scikit-learn**: check your weights, MSE, and R² match `LinearRegression` and `Ridge`
+
+⭐⭐ MIGHT ALSO INCLUDE OTHER PROJECTS / COURSEWORKS WHICH COINCIDES WITH THIS TOPIC. 
