@@ -16,3 +16,10 @@ Practising few projects on linear regression to get a grasp on the topic. Here's
 - [ ] **10. Compare with scikit-learn**: check your weights, MSE, and R² match `LinearRegression` and `Ridge`
 
 ⭐⭐ MIGHT ALSO INCLUDE OTHER PROJECTS / COURSEWORKS WHICH COINCIDES WITH THIS TOPIC. 
+
+
+# Materials
+
+Few materials that i found. Will keep updating here.
+
+1. https://medium.com/@pritioli/implementing-linear-regression-from-scratch-747343634494
