@@ -22,4 +22,15 @@ w,b = 0.0 ,0.0 #initial w and b
 epochs = 2000 # max epoch count
 
 for epoch in range(epochs):
+    y_pred = w*x + b #predicted y value
+    error = y_pred - y
+    loss = np.mean((error**2))
+
+    dw = 2 * np.mean(error * x) 
+    db = 2 * np.mean(error)
+
+    """
+    the math for this is in README.
+    """
+
     
