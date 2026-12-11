@@ -1,4 +1,6 @@
-## 1. Fake Line Fitting
+## 1. MSE & RMSE
+
+![alt text](image.png)
 
 ### Output
 ![alt text](image.png)
