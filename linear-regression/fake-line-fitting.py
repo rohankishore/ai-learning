@@ -7,17 +7,20 @@ import matplotlib.pyplot as plt
 
 rng = np.random.default_rng() #initialize the random num generator
 
-x = rng.integers(low=1, high=100, endpoint=True)  # random vals required for x
-noise = np.random.randn(100) #random vals for noise
 
-"""
-Notes for myself here. low is inclusive while high isnt. So adding endpoint=True makes the high inclusive too. 
-Or you can just make high += 1 , but that didnt amaze me much :)
-"""
 
-y = 3*x + 2 + noise #no need of loop. this is called vectorization or broadcasting.
+np.random.seed(0)
 
-lr = 1 # learning rate
+# data: generated once, before the loop
+x = rng.random(100) * 10             # 100 values between 0 and 10
+
+# can also just use [ x = np.random.rand(100) * 10 ] and it'll work fine. 
+
+noise = np.random.randn(100) * 0.5
+y = 3 * x + 2 + noise
+
+
+lr = 0.01 # learning rate
 
 w,b = 0.0 ,0.0 #initial w and b
 epochs = 2000 # max epoch count
@@ -53,3 +56,4 @@ np.linspace(0, 10, 100) creates 100 evenly spaced points from 0 to 100
 """
 
 plt.plot(xs, (w*xs + b), color="red")
+plt.show()
