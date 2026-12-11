@@ -1,9 +1,11 @@
 # #1 Linear Regression
 
+The linear regression model aims to find the optimal values for w and b that minimize the difference between the predicted values and the actual observations. The weight (w) governs the influence of the input variable, determining the slope of the fitted line, while the bias (b) allows for an adjustment of the line’s position on the y-axis. The interplay of these components forms the basis for constructing an effective linear regression model that accurately captures the underlying relationships within the data.
+
 Practising few projects on linear regression to get a grasp on the topic. Here's a small checklist for myself:
 
 - [✅] **1. Fake line fitting**: generate `y = 3x + 2 + noise`, learn `w` and `b` with gradient descent, plot the fitted line
-- [ ] **2. Loss curve plot**: track MSE every epoch and plot it to confirm it goes down
+- [ ] **2. House price predict**: Predict house pricing from a known dataset
 - [ ] **3. Study hours vs marks**: make your own small dataset and predict marks for a new input
 - [ ] **4. Normal equation version**: solve with `w = (XᵀX)⁻¹Xᵀy` in NumPy and compare with your gradient descent result
 - [ ] **5. Learning rate experiment**: try several learning rates, plot the loss curves, find when it diverges
