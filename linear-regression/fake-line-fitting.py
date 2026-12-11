@@ -49,4 +49,4 @@ for epoch in range(epochs):
     np.linspace(0, 10, 100) creates 100 evenly spaced points from 0 to 100
     """
 
-    
+    plt.plot(xs, (w*xs + b), color="red")
