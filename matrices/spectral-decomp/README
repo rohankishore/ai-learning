@@ -1,0 +1,16 @@
+# Output
+
+```bash
+Eigenvalues: [1. 6.]
+Eigenvectors (columns of Q):
+ [[ 0.4472136  -0.89442719]
+ [-0.89442719 -0.4472136 ]]
+Reconstruction error: 0.0
+Mode 0 error ||A v - w v||: 0.0
+Mode 1 error ||A v - w v||: 0.0
+
+Non-symmetric B eigenvalues: [6.37228132 0.62771868]
+V_b.T @ V_b (not orthogonal):
+ [[ 1.     -0.6565]
+ [-0.6565  1.    ]]
+```
