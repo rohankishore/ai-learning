@@ -1,4 +1,4 @@
-# ai-learning
+# AI Learning
 
 A small repo made to document my journey of learning AI and ML from scratch, reading docs and research papers. 
 
