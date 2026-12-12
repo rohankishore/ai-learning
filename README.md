@@ -21,4 +21,4 @@ I've tried my level best to comment everything, incl my stupid decisions here an
 
 # End Note
 
-I'll keep on updating the progress and i'll also implement a TOC soon. 
+I'll keep on updating the progress and i'll also <strike> implement a TOC soon. </strike> 
