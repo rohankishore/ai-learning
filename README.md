@@ -19,6 +19,9 @@ This is an extremely beginner level repo and you are NOT going to find any high 
 
 I've tried my level best to comment everything, incl my stupid decisions here and there. 
 
+#### About AI Usage
+I do use AI for getting detailed explanations and some visualizations. But the codes and comments are written by me, and not AI. 
+
 # End Note
 
 I'll keep on updating the progress and i'll also <strike> implement a TOC soon. </strike> 
