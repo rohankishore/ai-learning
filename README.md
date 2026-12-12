@@ -4,6 +4,14 @@ A small repo made to document my journey of learning AI and ML from scratch, rea
 
 # Repo Structure
 
+## Topics
+1. [Linear Regression](/linear-regression/)
+    <br> <t> a. [Fake line fitting](/linear-regression/fake-line-fitting/)
+    <br> <t> b. [MSE and RMSE](/linear-regression/mse-rmse/)
+    <br> <t> c. [Study vs Marks](/linear-regression/studyvsmarks/)
+2. [Matrices](/matrices/)
+<br> <t> a. [Spectral Decompostion](/matrices/spectral-decomp/)
+
 Repo is divided into diff folders topic wise. Each folder contains its respective projects related to the topic and an global README.md which contains basic math, and the output for a specific project.
 
 # Few Notes
