@@ -10,6 +10,9 @@ B = A_t * A # multiplying A transpose by A
 lamda, eigvects = np.linalg.eigh(B) #find eigenvalues and eigenvectors
 
 """
-the variable is named lamda instead of lambda to avoid contradicting with the python builtin lambda
+the variable is named lamda instead of lambda to avoid contradicting with the python builtin lambda.
+
+lamda is going to be a numpy ndarray.
+
 """
 
