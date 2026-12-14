@@ -25,3 +25,10 @@ singular_vals = np.sqrt(lamda)  # singular values in descending order
 S = np.diag(singular_vals)  # singular diagonal matrix
 
 U = (A @ V) / singular_vals  # divide each column j of (A @ V) by singular_vals[j]
+
+# Quick sanity check
+reconstructed = U @ S @ Vt
+print("U:\n", U)
+print("S:\n", S)
+print("Vt:\n", Vt)
+print("Matches A?", np.allclose(A, reconstructed))
