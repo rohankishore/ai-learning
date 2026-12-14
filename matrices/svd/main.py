@@ -16,4 +16,7 @@ the variable is named lamda instead of lambda to avoid contradicting with the py
 lamda is going to be a numpy ndarray.
 """
 
-singular_vals = np.emath.sqrt(lamda)
+singular_vals = np.sqrt(lamda)
+
+S = np.diag(singular_vals)
+print(S)
