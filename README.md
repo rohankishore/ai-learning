@@ -11,6 +11,7 @@ A small repo made to document my journey of learning AI and ML from scratch, rea
     <br> <t> c. [Study vs Marks](/linear-regression/studyvsmarks/)
 2. [Matrices](/matrices/)
 <br> <t> a. [Spectral Decompostion](/matrices/spectral-decomp/)
+<br> <t> b. [SVD](/matrices/svd/)
 
 Repo is divided into diff folders topic wise. Each folder contains its respective projects related to the topic and an global README.md which contains basic math, and the output for a specific project.
 
