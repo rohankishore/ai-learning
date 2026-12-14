@@ -16,4 +16,3 @@ lamda is going to be a numpy ndarray.
 
 
 """
-
