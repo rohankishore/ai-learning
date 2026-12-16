@@ -13,7 +13,7 @@ A small repo made to document my journey of learning AI and ML from scratch, rea
 <br> <t> a. [Spectral Decompostion](/matrices/spectral-decomp/)
 <br> <t> b. [SVD](/matrices/svd/)
 
-3. Activation Functions
+3. [Activation Functions](/activation-functions/)
 <br> <t> a. [Sigmoid](/activation-functions/sigmoid.py)
 <br> <t> b. [Tanh](/activation-functions/tanh.py)
 
