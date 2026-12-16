@@ -13,6 +13,10 @@ A small repo made to document my journey of learning AI and ML from scratch, rea
 <br> <t> a. [Spectral Decompostion](/matrices/spectral-decomp/)
 <br> <t> b. [SVD](/matrices/svd/)
 
+3. Activation Functions
+<br> <t> a. [Sigmoid](/activation-functions/sigmoid.py)
+<br> <t> b. [Tanh](/activation-functions/tanh.py)
+
 Repo is divided into diff folders topic wise. Each folder contains its respective projects related to the topic and an global README.md which contains basic math, and the output for a specific project.
 
 # Few Notes
