@@ -1,0 +1,1 @@
+Wont be keeping folders for each since this is basic beginner level stuff which can be explained with code itself.
