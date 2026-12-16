@@ -1,3 +1,19 @@
 #sigmoid function
-# this file covers the raw formula method. You can try numpy.exp() to simplify this whole file (probably) into like 1 or 2 line code
-# nevertheless, i might add that method at the bottom!
+# this file covers the raw formula method.
+import numpy as np
+
+# test array
+z = np.array([-4.0, -1.5, 0.0, 1.5, 4.0])
+
+"""
+The formula for sigmoid is:
+
+sigma = 1 / (1 + np.exp(-z))
+
+we'll be finding the denominator seperately now
+"""
+
+denominator = 1 + np.exp(-z) #numpy's exp function
+
+
+
