@@ -20,3 +20,4 @@ sig = 1/denominator
 Try printing sig and compare sig against 1 + np.exp(-z). 
 You'll see sig stays strictly between 0 and 1 while the denominator is always > 1.
 """
+
