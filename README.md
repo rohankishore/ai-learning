@@ -27,6 +27,9 @@ I've tried my level best to comment everything, incl my stupid decisions here an
 #### About AI Usage
 I do use AI for getting detailed explanations and some visualizations. But the codes and comments are written by me, and not AI. 
 
+# License
+MIT License. Do wtv the fck u want. Maybe even build a submarine.
+
 # End Note
 
 I'll keep on updating the progress and i'll also <strike> implement a TOC soon. </strike> 
